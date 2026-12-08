@@ -1,0 +1,8 @@
+target/
+.DS_Store
+HELP.md
+
+# Tasks 4 and 5 are submitted as screenshots, and their code holds AWS keys.
+# Keep them out of the GitHub repo.
+Boto3_S3/
+S3_Resources_Code/

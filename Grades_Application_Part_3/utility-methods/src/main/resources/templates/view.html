@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+    <head>
+        <meta charset="utf-8">
+        <title>Utility Methods</title>
+    </head>
+    <body>
+        <!-- 1. Is the word "Spring" present? (true / false) -->
+        <h1 th:text="${#strings.contains(text, 'Spring')}"></h1>
+
+        <!-- 2. Is the phrase "Spring Boot" present? -->
+        <h1 th:text="${#strings.contains(text, 'Spring Boot')}
+                     ? 'Spring Boot is present' : 'Spring Boot is not present'"></h1>
+    </body>
+</html>
